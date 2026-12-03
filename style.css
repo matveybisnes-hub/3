@@ -1,0 +1,452 @@
+/* Базовый сброс и переменные */
+:root {
+  --bg-color: #ffffff;
+  --text-main: #212529;
+  --text-secondary: #212529;
+  --border-color: #000000;
+  --divider-color: #d9d9d9;
+  --container-max: 1376px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* ==================== HEADER ==================== */
+.header {
+  padding: 16px 0 36px;
+}
+
+.header__inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.nav {
+  margin-left: auto;
+  margin-right: 160px;
+}
+
+.nav__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav__link {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  transition: opacity 0.2s ease;
+}
+
+.nav__link:hover {
+  opacity: 0.6;
+}
+
+.header__phone {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.burger span {
+  display: block;
+  width: 100%;
+  height: 1.5px;
+  background-color: var(--text-main);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* ==================== БЛОК 1: HERO ==================== */
+.hero {
+  padding-bottom: 120px;
+}
+
+.hero__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.hero__title {
+  font-size: 72px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  max-width: 794px;
+}
+
+.hero__cta {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.2;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.hero__cta:hover {
+  opacity: 0.65;
+}
+
+.hero__cta--mobile {
+  display: none;
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 24px;
+  align-items: stretch;
+}
+
+.hero__left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hero__lead {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.4;
+  max-width: 445px;
+  margin-bottom: 48px;
+}
+
+.hero__img-small {
+  width: 330px;
+  height: 493px;
+}
+
+.hero__right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero__img-large {
+  width: 100%;
+  height: 809px;
+}
+
+/* ==================== ОБЩАЯ ДВУХКОЛОНОЧНАЯ СЕТКА (БЛОКИ 2 и 3) ==================== */
+.split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 24px;
+  align-items: start;
+}
+
+.section-title {
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  max-width: 562px;
+}
+
+/* ==================== БЛОК 2: ABOUT ==================== */
+.about {
+  padding-bottom: 120px;
+}
+
+.about__text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 446px;
+  margin-bottom: 44px;
+}
+
+.about__text p {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.about__stats {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stat-item__value {
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.stat-item__label {
+  font-size: 16px;
+  line-height: 1.4;
+  max-width: 160px;
+}
+
+/* ==================== БЛОК 3: STEPS ==================== */
+.steps {
+  padding-bottom: 120px;
+}
+
+.steps__intro {
+  font-size: 16px;
+  line-height: 1.4;
+  max-width: 325px;
+  margin-bottom: 44px;
+}
+
+.steps__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.step-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--divider-color);
+}
+
+.step-row:first-child {
+  padding-top: 0;
+}
+
+.step-row__title {
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.step-row__desc {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* ==================== ПЛАНШЕТЫ (до 1024px) ==================== */
+@media (max-width: 1024px) {
+  .nav {
+    margin-right: 48px;
+  }
+
+  .hero__title {
+    font-size: 52px;
+  }
+
+  .hero__img-small {
+    width: 260px;
+    height: 390px;
+  }
+
+  .hero__img-large {
+    height: 640px;
+  }
+
+  .section-title {
+    font-size: 38px;
+  }
+
+  .step-row__title {
+    font-size: 28px;
+  }
+}
+
+/* ==================== МОБИЛЬНАЯ ВЕРСИЯ (до 768px) ==================== */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  /* Header mobile */
+  .header {
+    padding: 12px 0 24px;
+    position: relative;
+  }
+
+  .header__inner {
+    align-items: center;
+  }
+
+  .logo svg {
+    width: 28px;
+    height: 30px;
+  }
+
+  .header__phone {
+    display: none;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 16px;
+    background-color: var(--bg-color);
+    border-bottom: 1px solid var(--divider-color);
+    z-index: 20;
+  }
+
+  .nav.is-open {
+    display: block;
+  }
+
+  /* Block 1 Hero mobile */
+  .hero {
+    padding-bottom: 48px;
+  }
+
+  .hero__top {
+    margin-bottom: 20px;
+  }
+
+  .hero__title {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .hero__cta {
+    display: none;
+  }
+
+  .hero__cta--mobile {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .hero__grid {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+  }
+
+  .hero__lead {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .hero__img-small {
+    display: none;
+  }
+
+  .hero__img-large {
+    height: 340px;
+  }
+
+  /* Block 2 & 3 mobile */
+  .split-grid {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .about {
+    padding-bottom: 48px;
+  }
+
+  .about__text {
+    margin-bottom: 32px;
+  }
+
+  .about__stats {
+    gap: 20px;
+  }
+
+  .stat-item__value {
+    font-size: 24px;
+  }
+
+  .stat-item__label {
+    max-width: none;
+  }
+
+  .steps {
+    padding-bottom: 48px;
+  }
+
+  .steps__intro {
+    margin-bottom: 28px;
+  }
+
+  .step-row {
+    grid-template-columns: 1fr;
+    row-gap: 16px;
+    padding: 20px 0;
+  }
+
+  .step-row__title {
+    font-size: 24px;
+  }
+}

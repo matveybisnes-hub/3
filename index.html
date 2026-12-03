@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aveji — Эксклюзивная и нестандартная мебель для дома</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Шапка сайта -->
+    <header class="header">
+      <div class="container header__inner">
+        <a href="#" class="logo" aria-label="Aveji">
+          <svg width="36" height="38" viewBox="0 0 36 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18.6 2L6.2 35H10.4L13.8 25.8H25.8L29.2 35H33.6L21.2 2H18.6ZM15.1 22.3L19.8 9.2L24.5 22.3H15.1Z" fill="#212529"/>
+            <ellipse cx="19" cy="21.5" rx="15" ry="6.5" transform="rotate(-18 19 21.5)" stroke="#212529" stroke-width="1.4"/>
+          </svg>
+        </a>
+
+        <nav class="nav" id="main-nav">
+          <ul class="nav__list">
+            <li><a href="#about" class="nav__link">О нас</a></li>
+            <li><a href="#projects" class="nav__link">Проекты</a></li>
+            <li><a href="#materials" class="nav__link">Материалы</a></li>
+            <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+          </ul>
+        </nav>
+
+        <a href="tel:+79999999999" class="header__phone">+7 999 999 99 99</a>
+
+        <button class="burger" id="burger-btn" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- БЛОК 1: Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero__top">
+            <h1 class="hero__title">
+              ЭКСКЛЮЗИВНАЯ<br />
+              И НЕСТАНДАРТНАЯ<br />
+              МЕБЕЛЬ ДЛЯ ДОМА
+            </h1>
+            <a href="#order" class="hero__cta">ЗАКАЗАТЬ ПРОЕКТ</a>
+          </div>
+
+          <div class="hero__grid">
+            <div class="hero__left">
+              <p class="hero__lead">
+                Мы можем произвести любую мебель для вашего проекта и найти производственное решение любой задумки.
+              </p>
+              <a href="#order" class="hero__cta hero__cta--mobile">ЗАКАЗАТЬ ПРОЕКТ</a>
+              <div class="hero__img-small">
+                <img src="img/hero_small.jpg" alt="Интерьер с кожаным диваном" />
+              </div>
+            </div>
+
+            <div class="hero__right">
+              <div class="hero__img-large">
+                <img src="img/hero_large.jpg" alt="Гостиная с дизайнерской мебелью" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- БЛОК 2: О компании / Преимущества -->
+      <section class="about" id="about">
+        <div class="container split-grid">
+          <div class="split-grid__left">
+            <h2 class="section-title">
+              Более 5 лет создаем мебель для вашего комфорта
+            </h2>
+          </div>
+
+          <div class="split-grid__right">
+            <div class="about__text">
+              <p>
+                Мы — команда профессионалов, которая может произвести любую мебель для вашего проекта, а также найти производственное решение любой задумки.
+              </p>
+              <p>
+                Наша основная цель — реализовывать самые смелые задумки, и делать это качественно и аккуратно.
+              </p>
+              <p>
+                В качестве материалов мы используем натуральные — стекло, дерево, бетон, камень, металл и эпоксидную смолу.
+              </p>
+            </div>
+
+            <div class="about__stats">
+              <div class="stat-item">
+                <div class="stat-item__value">1 год</div>
+                <div class="stat-item__label">гарантии на всю продукцию</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-item__value">300+</div>
+                <div class="stat-item__label">выполненных проектов</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-item__value">15 дней</div>
+                <div class="stat-item__label">срок производства</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- БЛОК 3: Как мы работаем -->
+      <section class="steps" id="projects">
+        <div class="container split-grid">
+          <div class="split-grid__left">
+            <h2 class="section-title">Как мы работаем</h2>
+          </div>
+
+          <div class="split-grid__right">
+            <p class="steps__intro">
+              Алгоритм работы с нами для удобства и понимания проекта
+            </p>
+
+            <div class="steps__list">
+              <article class="step-row">
+                <h3 class="step-row__title">Идея</h3>
+                <p class="step-row__desc">
+                  Клиент приходит к нам с идеей. Это может быть изображение/ эскиз или другой референс. А мы думаем над тем, как это реализовать, делаем технические чертежи и предлагаем решения по материалам.
+                </p>
+              </article>
+
+              <article class="step-row">
+                <h3 class="step-row__title">Техническое задание</h3>
+                <p class="step-row__desc">
+                  Вместе с клиентом формулируем корректное ТЗ, которое включает в себя визуализацию изделия, эскизный чертёж с габаритами, информацию по материалам и отделке, срок реализации проекта и другие обязательные пункты.
+                </p>
+              </article>
+
+              <article class="step-row">
+                <h3 class="step-row__title">Коммерческое предложение</h3>
+                <p class="step-row__desc">
+                  Предпочтительно используем натуральные материалы. Но любую смету можем оптимизировать, упростив материалы или конструктив. Смотрим на бюджет клиента и согласовываем коммерческое предложение.
+                </p>
+              </article>
+
+              <article class="step-row">
+                <h3 class="step-row__title">Подготовка рабочего проекта</h3>
+                <p class="step-row__desc">
+                  Рабочая документация включает в себя чертежи, узлы, разрезы, спецификации, маркировку. Мы тщательно утверждаем с клиентом все габариты и материалы, прежде чем приступить к производству.
+                </p>
+              </article>
+
+              <article class="step-row">
+                <h3 class="step-row__title">Производство и монтаж</h3>
+                <p class="step-row__desc">
+                  Производство занимает от 15 рабочих дней, в зависимости от сложности и объёма. Монтажом тоже занимаемся самостоятельно. Ведь мы это сделаем быстро и аккуратно.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const burgerBtn = document.getElementById("burger-btn");
+    const mainNav = document.getElementById("main-nav");
+
+    burgerBtn.addEventListener("click", () => {
+      const isOpen = mainNav.classList.toggle("is-open");
+      burgerBtn.classList.toggle("is-active", isOpen);
+      burgerBtn.setAttribute("aria-expanded", String(isOpen));
+    });
+  </script>
+</body>
+</html>
